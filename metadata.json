@@ -1,0 +1,6 @@
+{
+  "name": "Sheru Bhai: City King",
+  "description": "An action-packed 2D open-world top-down city game where Sheru Bhai explores the streets, drives cars, collects gold, defends Sheru Villa, and battles rival gangsters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
